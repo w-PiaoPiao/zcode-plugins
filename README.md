@@ -458,4 +458,4 @@ path, used by uninstall to restore).
 
 ## License
 
-[MITNC-1.0](LICENSE) © 2026 w-PiaoPiao（MIT + NO CLAUDE License）
+[MITNC-1.1](LICENSE) © 2026 w-PiaoPiao（MIT + No Capture License）
